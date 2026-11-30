@@ -1,5 +1,7 @@
-import pytest 
+import pytest
+
 from app.text import clean_quote
+
 
 @pytest.mark.parametrize(
     ("raw", "expected"),
