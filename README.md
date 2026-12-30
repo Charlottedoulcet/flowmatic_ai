@@ -1,6 +1,8 @@
 # flowmatic-ai
 
-Python microservice (FastAPI) that will host the AI features of Flowmatic, called by the Spring backend over HTTP.
+Python microservice (FastAPI) that will host the AI features of Flowmatic, to be called by the Spring backend over HTTP.
+
+Status: skeleton only (`GET /health`), not connected to the backend yet. Project architecture: [ARCHI.md](https://github.com/Charlottedoulcet/flowmatic-back/blob/dev/ARCHI.md).
 
 ## Run
 
